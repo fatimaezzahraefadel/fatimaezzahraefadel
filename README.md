@@ -14,15 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 💫 About Me:
-I'm currently working on  
-→ A data engineering project at INPT.
-
-I'm currently learning  
-→ Foundations of data engineering, machine learning, and AI (school curriculum).
-
-Ask me about  
-→ My interest in ERP systems – SAP and working with Odoo.
+Passionate about data and its potential, I'm currently focused on AI and data engineering projects that solve real-world problems. On the enterprise side, I'm drawn to ERP systems — I've worked hands-on with Odoo and have a strong interest in SAP and how these platforms shape business operations..
 
 
 ## 🌐 Socials:
